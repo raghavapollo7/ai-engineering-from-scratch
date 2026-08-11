@@ -5,7 +5,9 @@ __pycache__/
 .Python
 env/
 venv/
-.venv/
+*.pt
+*.pth
+*.safetensors.venv/
 *.egg-info/
 dist/
 build/
